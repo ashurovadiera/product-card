@@ -1,0 +1,284 @@
+body {
+  font-family: "Montserrat";
+  font-size: 13px;
+  color: #515076;
+  letter-spacing: 0%;
+  margin: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+.footer {
+  margin-top: 50px;
+  background-color: #3A3A3A;
+  font-family: system-ui, -apple-system, sans-serif;
+  padding: 56px 24px 36px;
+}
+
+.footer__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer__title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 14px;
+}
+
+.footer__text {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: normal;
+  color: #ffffff;
+  margin: 0 0 22px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 18px;
+}
+
+.footer__socials-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.footer__subscribe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer__subscribe-title {
+  font-size: 15px;
+  font-weight: 400;
+  color: #e4e4e7;
+  margin: 0 0 14px;
+}
+
+.footer__form {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 6px 8px 6px 16px;
+  width: 340px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.footer__input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #000000BF;
+  flex: 1;
+  min-width: 0;
+}
+
+.footer__button {
+  background: transparent;
+  border: none;
+  border-left: 1px solid #d4d4d8;
+  padding: 6px 10px 6px 14px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.footer__links-title {
+  font-size: 20px;
+  font-style: medium;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.footer__list {
+  font-size: 18px;
+  font-weight: 400;
+  font-style: regular;
+  color: #ffffff;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__list a {
+  font-size: 13px;
+  color: #d4d4d8;
+  text-decoration: none;
+}
+
+.footer__list a:hover {
+  color: #ffffff;
+}
+
+.footer__bottom {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer__divider {
+  width: 36px;
+  height: 1px;
+  background-color: #a1a1aa;
+  margin-bottom: 18px;
+}
+
+.footer__copyright {
+  font-size: 18px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.modal--showed {
+  display: flex;
+}
+
+.modal__overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+  z-index: 1001;
+}
+
+.modal__content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1002;
+  background-color: #ffffff;
+  color: #18181b;
+  width: 90%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px 24px;
+  border-radius: 8px;
+  box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.modal__close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-size: 26px;
+  line-height: 1;
+  color: #71717a;
+  cursor: pointer;
+}
+
+.modal__close:hover {
+  color: #18181b;
+}
+
+.modal__title {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modal__field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #3f3f46;
+}
+
+.modal__field input {
+  padding: 10px 12px;
+  border: 1px solid #d4d4d8;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.modal__field input:focus {
+  border-color: #3f3f3f;
+}
+
+.modal__submit {
+  margin-top: 8px;
+  padding: 12px;
+  background-color: #3f3f3f;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.modal__submit:hover {
+  background-color: #27272a;
+}
+
+.register-open-btn {
+  align-self: flex-start;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #ffffff;
+  color: #18181b;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.register-open-btn:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подвал сайта ДЗ №11</title>
+  <link rel="stylesheet" href="homework-11.style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__info">
+        <h2 class="footer__title">Product Cards</h2>
+
+        <p class="footer__text">У Нас Самые Лучшие Продукты Для Кожи!</p>
+        
+        <div class="footer__socials">
+          <a class="footer__socials-link" href="#" aria-label="Telegram">
+            <img
+            class="footer__socials-icon"
+            src="images-footer/Vector.svg"
+            alt=""
+            />
+          </a>
+
+          <a class="footer__socials-link" href="#" aria-label="VK">
+            <img
+            class="footer__socials-icon"
+            src="images-footer/Vector-1.svg"
+            alt=""
+            />
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__subscribe">
+        <h3 class="footer__subscribe-title">Подпишись на наши акции:</h3>
+        <form class="footer__form" id="subscribe-form">
+          <label class="visually-hidden" for="email"> Email </label>
+          <input
+          class="footer__input"
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Введи Email..."
+          required
+          />
+
+          <button class="footer__button" type="submit">Подписаться</button>
+        </form>
+        <button class="register-open-btn"
+        id="open-modal-btn"
+        type="button">Регистрация</button>
+      </div>
+
+
+
+      <nav class="footer__navigation"
+      aria-label="Быстрые ссылки">
+      <h4 class="footer__links-title">Быстрые ссылки</h4>
+      <ul class="footer__list">
+        <li><a href="#">Главная</a></li>
+        <li><a href="#">Магазин</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+    </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="footer__divider"></div>
+      <p class="footer__copyright">www.product-cards.com&copy;all right reserve</p>
+    </div>
+  </footer>
+
+
+
+    <div class="modal" id="register-modal">
+      <div class="modal__overlay"></div>
+      <div class="modal__content">
+        <button class="modal__close" id="close-modal-btn" type="button" aria-label="Закрыть">
+        &times;
+        </button>
+
+        <h2 class="modal__title">Регистрация</h2>
+
+        <form class="modal__form" id="register-form" novalidate>
+          <div class="modal__field">
+            <label for="firstName">Имя</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Введите ваше имя" required minlength="2" />
+          </div>
+
+          <div class="modal__field">
+            <label for="lastName">Фамилия</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Введите вашу фамилию" required minlength="2" />
+          </div>
+
+          <div class="modal__field">
+            <label for="birthDate">Дата рождения</label>
+            <input type="date" id="birthDate" name="birthDate" required />
+          </div>
+
+          <div class="modal__field">
+            <label for="login">Логин</label>
+            <input type="text" id="login" name="login" placeholder="Придумайте логин" required minlength="4" />
+          </div>
+
+          <div class="modal__field">
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password" placeholder="Введите пароль" required minlength="6" />
+          </div>
+
+          <div class="modal__field">
+            <label for="confirmPassword">Повторение пароля</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Повторите пароль" required minlength="6" />
+          </div>
+
+          <button class="modal__submit" type="submit">Зарегистрироваться</button>
+        </form>
+      </div>
+    </div>
+  <script src="homework-11.js"></script>
+</body>
+</html>
