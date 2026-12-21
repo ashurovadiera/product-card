@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Additional assignments-5</title>
+  <link rel="stylesheet" href="additional assignments-5.style.css">
+</head>
+<body>
+  <div class="subscribe__form">
+  <form id="subscribe-form" novalidate>
+    <label class="vissualy-hiden" for="email" id="email"> Email </label>
+    <input
+    class="form__input"
+    placeholder="Введи Email..."
+    name="email"
+    type="email"
+    minlength="6"
+    maxlength="30"
+    required
+    />
+    <button
+    class="form__button-submit"
+    type="submit"> Подписаться </button>
+  </form>
+
+
+  <form id="feedback__form" novalidate>
+    <div class="feedback__field">
+      <label for="firstName"> Имя </label>
+      <input type="text"
+      id="firstName"
+      name="firstName"
+      placeholder="Введите свое имя"
+      minlength="2"
+      required
+      />
+    </div>
+
+    <div class="feedback__field">
+      <label for="feedback__email"> Email </label>
+      <input type="email"
+      id="feedback__email"
+      name="email"
+      placeholder="Введите свой email"
+      required
+      />
+    </div>
+
+    <div class="feedback__field">
+      <label for="message"> Сообщение </label>
+      <textarea
+      id="message"
+      name="message"
+      placeholder="Напишите сообщение"
+      required
+      ></textarea>
+      </div>
+
+    <div class="feedback__field">
+      <label for="username"> Имя пользователя </label>
+      <input type="text"
+      id="username"
+      name="username"
+      placeholder="Введите имя пользователя"
+      required
+      />
+    </div>
+
+    <button class="feedback__submit-button" type="submit"> Отправить </button>
+  </form>
+
+
+    <div class="counter__box">
+      <label for="symbols__counter"> Счётчик символов </label>
+      <textarea id="symbols__counter" maxlength="100"></textarea>
+      <p class="counter__text"> 0 / 100 </p>
+    </div>
+
+
+    <div class="select__box">
+      <label for="select"> Направление: </label>
+      <select id="select" name="select">
+        <option value="Frontend"> Frontend </option>
+        <option value="Backend"> Backend </option>
+        <option value="Design"> Design </option>
+      </select>
+    </div>
+
+
+  <form id="checkbox__form" novalidate>
+  <div class="checkbox__field">
+    <label for="consent__checkbox"> Я согласен с правилами </label>
+    <input type="checkbox" id="consent__checkbox" name="consent__checkbox" required/>
+  </div>
+  <button type="submit"> Отправить </button>
+  </form>
+ </div>
+
+  <form id="user__form" novalidate>
+  <div class="container__user__form">
+    <label for="user__firstName"> Имя </label>
+    <input type="text"
+    id="user__firstName"
+    name="firstName"
+    placeholder="Введите ваше имя"
+    required
+    />
+
+    <label for="user__lastName"> Фамилия </label>
+    <input type="text"
+    id="user__lastName"
+    name="lastName"
+    placeholder="Введите вашу фамилию"
+    required
+    />
+
+    <label for="user__email"> Email </label>
+    <input type="email"
+    id="user__email"
+    name="user__email"
+    placeholder="Введите свой email"
+    required
+    />
+
+    <label for="birthDate"> Дата рождения </label>
+    <input type="date"
+    id="birthDate"
+    name="birthDate"
+    required
+    />
+    
+    <label for="user__select"> Направление </label>
+    <select id="user__select" name="user__select">
+      <option value="Frontend"> Frontend </option>
+      <option value="Backend"> Backend </option>
+      <option value="Design"> Design </option>
+    </select>
+
+    <label for="user__comments"> Комментарий </label>
+    <textarea
+    id="user__comments"
+    name="user__comments"
+    placeholder="Напишите комментарий"
+    required
+    ></textarea>
+
+    <label for="user__checkbox"> Я согласен с правилами </label>
+    <input type="checkbox"
+    id="user__checkbox"
+    name="user__checkbox"
+    required/>
+
+    <button type="submit" class="submit__button"> Отправить </button>
+  </div>
+  </form>
+
+  <script src="additional assignments-5.js"></script>
+</body>
+</html>

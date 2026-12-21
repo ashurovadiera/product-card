@@ -1,0 +1,22 @@
+.container__user__form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 100px;
+  background-color:rgb(192, 191, 190);
+  width: 90%;
+  max-width: 350px;
+  max-height: 90vh;
+  font-size: 18px;
+}
+
+.subscribe__form{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 100px;
+  background-color:rgb(122, 121, 121);
+  width: 90%;
+  max-width: 350px;
+  max-height: 90vh;
+}
